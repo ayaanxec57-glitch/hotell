@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom fine-grained luxury styling additions */
+/* Apply to all elements universally to ensure no default white browser scrollbars appear anywhere */
+*, html, body {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2520 #0a0a0a;
+}
+
+/* Light theme standard fallback */
+.light, .light-theme, [data-theme="light"],
+.light *, .light-theme *, [data-theme="light"] * {
+  scrollbar-color: #cfc9bf #f5f3ef;
+}
+
+/* Chrome, Edge, Safari - Universal overrides */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a2520;
+  border-radius: 4px;
+  border: 1.5px solid #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f2ca50;
+}
+
+/* Light theme Chrome, Edge, Safari overrides */
+.light ::-webkit-scrollbar-track,
+.light-theme ::-webkit-scrollbar-track,
+[data-theme="light"] ::-webkit-scrollbar-track,
+.light *::-webkit-scrollbar-track,
+.light-theme *::-webkit-scrollbar-track,
+[data-theme="light"] *::-webkit-scrollbar-track {
+  background: #f5f3ef;
+}
+
+.light ::-webkit-scrollbar-thumb,
+.light-theme ::-webkit-scrollbar-thumb,
+[data-theme="light"] ::-webkit-scrollbar-thumb,
+.light *::-webkit-scrollbar-thumb,
+.light-theme *::-webkit-scrollbar-thumb,
+[data-theme="light"] *::-webkit-scrollbar-thumb {
+  background: #cfc9bf;
+  border: 1.5px solid #f5f3ef;
+}
+
+.light ::-webkit-scrollbar-thumb:hover,
+.light-theme ::-webkit-scrollbar-thumb:hover,
+[data-theme="light"] ::-webkit-scrollbar-thumb:hover,
+.light *::-webkit-scrollbar-thumb:hover,
+.light-theme *::-webkit-scrollbar-thumb:hover,
+[data-theme="light"] *::-webkit-scrollbar-thumb:hover {
+  background: #8e6f20;
+}
+
+/* Remove default date picker icon stylings to match minimalist design */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.8) sepia(50%) saturate(200%) hue-rotate(5deg);
+  cursor: pointer;
+}

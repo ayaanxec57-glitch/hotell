@@ -1,0 +1,6 @@
+{
+  "name": "L'Obsidienne",
+  "description": "An AI-enhanced luxury sanctuary blending heritage with future hospitality.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
